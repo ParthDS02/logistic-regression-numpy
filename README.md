@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Logistic Regression with NumPy and Python
 
 **Domain**: Machine Learning / Classification
@@ -40,3 +41,7 @@ The approach includes the following steps:
 
 ---
 *Note: The `Struture.docx` file in this repository is for personal understanding and structural reference only.*
+=======
+# Logistic-Regression-with-NumPy-and-Python
+Implementation of Logistic Regression from scratch using NumPy and Python. The project demonstrates core machine learning concepts like sigmoid function, gradient descent, and binary classification without using ML libraries.
+>>>>>>> 0c3394a0f70f5c801b350f18c51a241ac3db6a39
