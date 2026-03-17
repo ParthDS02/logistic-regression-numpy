@@ -1,16 +1,15 @@
-<<<<<<< HEAD
 # Logistic Regression with NumPy and Python
 
 **Domain**: Machine Learning / Classification
 **Project Status**: Completed
 
-## 🚀 Tagline
+## Tagline
 Predicting DMV Written Test Results using a Custom Logistic Regression Model from Scratch.
 
-## 📝 Problem Statement
+## Problem Statement
 The objective of this project is to build a logistic regression model to predict the outcome of a DMV written test based on the scores of two preceding practice tests. The aim is to classify whether a candidate will pass or fail, thereby identifying the decision boundary that separates successful candidates from unsuccessful ones.
 
-## 💡 Solution Approach
+## Solution Approach
 This project implements a Logistic Regression classification algorithm from scratch without relying on high-level machine learning libraries (like Scikit-Learn) for the core model. 
 
 The approach includes the following steps:
@@ -21,20 +20,20 @@ The approach includes the following steps:
 5. **Decision Boundary**: Plotting the convergence of the cost function and visualizing the mathematical decision boundary that separates the passing and failing classes.
 6. **Predictions**: Using the optimized $\theta$ values to predict the outcomes for new data points.
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Python**: Core programming language.
 - **NumPy**: For efficient numerical computations and matrix operations.
 - **Pandas**: (If used) For data manipulation and loading the CSV dataset.
 - **Matplotlib / Seaborn**: For visualizing the data, cost function convergence, and the decision boundary.
 - **Jupyter Notebook**: For interactive development and step-by-step execution.
 
-## ✨ Key Features
+## Key Features
 - **Scratch Implementation**: Complete implementation of gradient descent, cost function, and logistic regression equations from the ground up.
 - **Data Visualization**: Clear visual representation of the test data and pass/fail classes.
 - **Optimization Tracking**: Visual plot showing the convergence of the cost function over multiple iterations to ensure the model is learning correctly.
 - **Decision Boundary Plot**: A clean visualization showing how the model mathematically separates the two classes on a 2D plane.
 
-## 📈 Impact & Results
+## Impact & Results
 - Successfully built a working classification model capable of predicting the probability of passing the DMV test.
 - Demonstrated a deep fundamental understanding of how Logistic Regression and Gradient Descent work under the hood.
 - Visualized the decision boundary effectively, proving the model's ability to separate the classes based on the optimized $\theta$ parameters.
@@ -44,4 +43,3 @@ The approach includes the following steps:
 =======
 # Logistic-Regression-with-NumPy-and-Python
 Implementation of Logistic Regression from scratch using NumPy and Python. The project demonstrates core machine learning concepts like sigmoid function, gradient descent, and binary classification without using ML libraries.
->>>>>>> 0c3394a0f70f5c801b350f18c51a241ac3db6a39
